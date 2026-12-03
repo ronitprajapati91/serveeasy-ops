@@ -1,0 +1,63 @@
+# ---------- Gradle / Kotlin ----------
+.gradle/
+.kotlin/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+/captures
+.externalNativeBuild
+.cxx
+
+# ---------- Android build outputs ----------
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+/app/release/
+/app/debug/
+
+# ---------- Local config (machine-specific) ----------
+local.properties
+
+# ---------- Secrets: never commit ----------
+google-services.json
+GoogleService-Info.plist
+*.jks
+*.keystore
+keystore.properties
+*service-account*.json
+*-firebase-adminsdk-*.json
+.env
+.env.*
+*.pem
+*.p12
+
+# ---------- IntelliJ / Android Studio ----------
+*.iml
+*.ipr
+*.iws
+.idea/*
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+!.idea/runConfigurations.xml
+!.idea/.name
+
+# ---------- Other editors ----------
+.vscode/
+*.swp
+*~
+
+# ---------- Flutter module (also has its own .gitignore) ----------
+flutter_catalogue/build/
+flutter_catalogue/.dart_tool/
+flutter_catalogue/.android/
+flutter_catalogue/.ios/
+flutter_catalogue/.idea/
+flutter_catalogue/.flutter-plugins
+flutter_catalogue/.flutter-plugins-dependencies
+
+# ---------- OS / misc ----------
+.DS_Store
+Thumbs.db
+*.log
+*.hprof
